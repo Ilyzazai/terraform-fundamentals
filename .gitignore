@@ -1,0 +1,33 @@
+# Terraform working directories
+**/.terraform/*
+
+# Terraform state files can contain sensitive data
+*.tfstate
+*.tfstate.*
+
+# Saved plans can contain sensitive data
+*.tfplan
+
+# Crash and diagnostic logs
+crash.log
+crash.*.log
+
+# Local override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Local CLI configuration
+.terraformrc
+terraform.rc
+
+# Explicit secret variable files
+*.secret.tfvars
+*.secrets.tfvars
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
